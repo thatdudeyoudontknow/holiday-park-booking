@@ -1,0 +1,7 @@
+Flask<3
+Werkzeug<3
+Flask-SQLAlchemy
+Flask-Login
+Flask-WTF
+Flask-Migrate
+email-validator
